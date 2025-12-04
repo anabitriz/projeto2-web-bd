@@ -1,0 +1,20 @@
+<h1>Serviços</h1>
+
+<form action="/servicos/criar" method="post">
+  <input type="text" name="nome" placeholder="Nome do serviço" required>
+  <button type="submit">Adicionar Serviço</button>
+</form>
+
+<hr>
+
+<h2>Lista de Serviços</h2>
+
+<ul>
+  {{#each servicos}}
+    <li>
+      {{this.nome}}
+      <a href="/servicos/editar/{{this.id}}">Editar</a>
+      <a href="/servicos/remover/{{this.id}}">Remover</a>
+    </li>
+  {{/each}}
+</ul>

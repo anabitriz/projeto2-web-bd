@@ -1,0 +1,8 @@
+<h1>Editar Serviço</h1>
+
+<form action="/servicos/atualizar/{{servico.id}}" method="post">
+  <input type="text" name="nome" value="{{servico.nome}}" required>
+  <button type="submit">Salvar</button>
+</form>
+
+<a href="/servicos">Voltar</a>
